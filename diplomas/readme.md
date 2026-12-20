@@ -15,6 +15,6 @@
 | 5 | [**Разведочный анализ данных (EDA)**](./eda-stepik.pdf) | Stepik |
 | 6 | [**Yet Another Conference on Education 2026**](./yace_2026-yandex.pdf) | Yandex |
 | 7 | [**AI Analytics Week**](./AI_Analytics_Week-YE.pdf) | ШАД |
-| 8 | [**БИМ: «Город будущего» — сертификат**](./bim_2026-t2.jpg) | T2 |
-| 9 | [**БИМ: «Город будущего» — призовое место**](./bim_2026_prize-t2.jpg) | T2 |
+| 8 | [**БИМ: «Город будущего» — сертификат**](./bim_2026-t2.jpg) | t2 |
+| 9 | [**БИМ: «Город будущего» — призовое место**](./bim_2026_prize-t2.jpg) | t2 |
 | 10 | [**Deep Learning**](./dl-stepik.pdf) | Stepik |
